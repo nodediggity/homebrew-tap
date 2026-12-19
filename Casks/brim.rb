@@ -1,6 +1,6 @@
 cask "brim" do
-  version "0.9.1"
-  sha256 "8f26d4adcf9ae763f090deca26005cdb77525419f37c8cd1a9d2b8dd9931fafd"
+  version "0.10.0"
+  sha256 "7d93c5ef800cd9e99b395a8d01f560e9ed6040dacc4bce018469f9ff229cbd61"
 
   url "https://github.com/nodediggity/brim/releases/download/v#{version}/Brim-#{version}.dmg"
   name "Brim"
@@ -16,5 +16,8 @@ cask "brim" do
 
   app "Brim.app"
 
-  zap trash: "~/Library/Containers/sh.brim.app"
+  zap trash: [
+    "~/Library/Containers/bar.brim.app",
+    "~/Library/Containers/sh.brim.app",
+  ]
 end
